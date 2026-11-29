@@ -15,11 +15,11 @@
             "id": 270692521,
             "language": "C",
             "license": "MIT",
-            "last_commit": "2026-11-16T05:03:50Z",
-            "open_issues": 444,
+            "last_commit": "2026-11-28T23:07:28Z",
+            "open_issues": 441,
             "owner": "zmkfirmware",
             "repo": "zmk",
-            "stars": 4342,
+            "stars": 4343,
             "topics": [
               "bluetooth",
               "hacktoberfest",
@@ -47,11 +47,11 @@
                 "id": 59771425,
                 "language": "C",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T19:56:05Z",
-                "open_issues": 5032,
+                "last_commit": "2026-11-28T23:50:25Z",
+                "open_issues": 5049,
                 "owner": "zephyrproject-rtos",
                 "repo": "zephyr",
-                "stars": 17204,
+                "stars": 17211,
                 "topics": [
                   "bluetooth",
                   "bluetooth-le",
@@ -210,7 +210,7 @@
             "open_issues": 2,
             "owner": "urob",
             "repo": "zmk-config",
-            "stars": 1404,
+            "stars": 1406,
             "topics": [
               "corneish-zen",
               "keyboard-layout",
@@ -237,7 +237,7 @@
             "open_issues": 19,
             "owner": "sunaku",
             "repo": "glove80-keymaps",
-            "stars": 763,
+            "stars": 764,
             "topics": [
               "engram",
               "glove80",
@@ -494,7 +494,7 @@
             "id": 738857747,
             "language": "C",
             "license": null,
-            "last_commit": "2026-11-23T05:51:13Z",
+            "last_commit": "2026-11-29T17:44:16Z",
             "open_issues": 0,
             "owner": "badjeff",
             "repo": "zmk-config",
@@ -807,7 +807,7 @@
                 "open_issues": 286,
                 "owner": "fffaraz",
                 "repo": "awesome-cpp",
-                "stars": 74672,
+                "stars": 74692,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -838,10 +838,10 @@
                 "language": null,
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-26T13:56:23Z",
-                "open_issues": 102,
+                "open_issues": 103,
                 "owner": "veggiemonk",
                 "repo": "awesome-docker",
-                "stars": 37310,
+                "stars": 37315,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -878,10 +878,10 @@
                 "language": null,
                 "license": "CC0-1.0",
                 "last_commit": "2024-09-01T20:32:39Z",
-                "open_issues": 380,
+                "open_issues": 385,
                 "owner": "sdras",
                 "repo": "awesome-actions",
-                "stars": 28470,
+                "stars": 28476,
                 "topics": [
                   "actions",
                   "actions-list",
@@ -908,7 +908,7 @@
                 "language": null,
                 "license": "CC0-1.0",
                 "last_commit": "2026-10-23T08:16:08Z",
-                "open_issues": 133,
+                "open_issues": 138,
                 "owner": "dictcp",
                 "repo": "awesome-git",
                 "stars": 2984,
@@ -1062,7 +1062,7 @@
                 "open_issues": 0,
                 "owner": "badjeff",
                 "repo": "zmk-feature-split-esb",
-                "stars": 60,
+                "stars": 61,
                 "topics": [
                   "enhanced-shockburst",
                   "esb",
@@ -3704,7 +3704,7 @@
                 "open_issues": 8,
                 "owner": "MrMarble",
                 "repo": "zmk-viewer",
-                "stars": 180,
+                "stars": 179,
                 "topics": [
                   "cli",
                   "generator",
@@ -3778,7 +3778,7 @@
                     "open_issues": 68,
                     "owner": "nickcoutsos",
                     "repo": "keymap-editor",
-                    "stars": 2111,
+                    "stars": 2113,
                     "topics": [
                       "configurator",
                       "editor",
@@ -3805,7 +3805,7 @@
                     "open_issues": 68,
                     "owner": "nickcoutsos",
                     "repo": "keymap-editor",
-                    "stars": 2111,
+                    "stars": 2113,
                     "topics": [
                       "configurator",
                       "editor",
@@ -4102,7 +4102,7 @@
                 "open_issues": 2,
                 "owner": "zzeneg",
                 "repo": "qmk-hid-host",
-                "stars": 78,
+                "stars": 79,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:08:45.702Z"
@@ -4349,7 +4349,7 @@
             "open_issues": 0,
             "owner": "aroum",
             "repo": "ufa",
-            "stars": 50,
+            "stars": 51,
             "topics": []
           },
           "first_seen": "2026-08-29T01:08:45.702Z"
@@ -4753,7 +4753,7 @@
             "open_issues": 5,
             "owner": "taichan1113",
             "repo": "AdeptBLE",
-            "stars": 161,
+            "stars": 160,
             "topics": []
           },
           "first_seen": "2026-08-29T01:08:45.702Z"
@@ -5026,7 +5026,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T22:56:07.926Z",
+    "last_updated": "2026-11-29T23:18:54.553Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome ZMK firmware resources, links, zmk-config's, zmk-drivers, tools, hardware, and community projects.",
@@ -5035,7 +5035,7 @@
       "language": null,
       "license": "CC0-1.0",
       "last_commit": "2026-11-23T20:05:15Z",
-      "open_issues": 0,
+      "open_issues": 1,
       "owner": "mctechnology17",
       "repo": "awesome-zmk",
       "stars": 206,
